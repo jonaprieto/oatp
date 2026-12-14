@@ -5,18 +5,18 @@ class Oatp < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/jonaprieto/oatp/releases/download/v0.7.14/oatp-0.7.14-macos-arm64.tar.gz"
-      sha256 "e5f8f1c2d9aec215e25f4f6a2937ae165add389bd1207ed97a83f06517a5d267"
+      url "https://github.com/jonaprieto/oatp/releases/download/v0.7.15/oatp-0.7.15-macos-arm64.tar.gz"
+      sha256 "93e006742c3916ebd3dfecfc07b225c3b1ac0f3d70f8eb4a72f34776c76ea1e0"
     else
-      url "https://github.com/jonaprieto/oatp/releases/download/v0.7.14/oatp-0.7.14-macos-x86_64.tar.gz"
-      sha256 "2b5ed041c394babdcb776bedd920e2de8a6aa5b1b92dae5f29cd531e1d0f7599"
+      url "https://github.com/jonaprieto/oatp/releases/download/v0.7.15/oatp-0.7.15-macos-x86_64.tar.gz"
+      sha256 "0b0e31d78b3ece3a79b7749b96fd7bd89600fec34562ac37e6c5de1210315016"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/jonaprieto/oatp/releases/download/v0.7.14/oatp-0.7.14-linux-x86_64.tar.gz"
-      sha256 "78bc3d7ad40b0cb8170d376d2d5a2715ed4efd2a63f410ed2c9458f2477e81bd"
+      url "https://github.com/jonaprieto/oatp/releases/download/v0.7.15/oatp-0.7.15-linux-x86_64.tar.gz"
+      sha256 "5dbc0e76693c6d2468c0db7d9b681be9637c3577e2d852b9c69341f0622ac436"
     else
       odie "oatp currently publishes Linux x86_64 binaries only"
     end
