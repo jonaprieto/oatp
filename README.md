@@ -193,6 +193,9 @@ project, which remains a historical reference for its online-prover integration.
 [`termcolor-widgets`](https://github.com/jonaprieto/lean-termcolor-widgets), and
 [`termcolor-repl`](https://github.com/jonaprieto/lean-termcolor-repl) provide the application stack.
 
+[`oatp-proofwidgets`](https://github.com/jonaprieto/oatp-proofwidgets) adds optional
+ProofWidgets views for OATP goals and proof-search events.
+
 The CLI and REPL share `OATP.Argus` resource, catalogue, and online-service option specs; their
 different problem/session positionals remain frontend-specific.
 
