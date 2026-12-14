@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.16 — 2026-12-14
+
+- Link oatp-proofwidgets from the README now that it is public.
+
 ## 0.7.15 — 2026-12-14
 
 - Ship the standard Apache-2.0 license text so GitHub detects it.
